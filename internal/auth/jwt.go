@@ -17,3 +17,7 @@ func BearerToken(header string) (string, error) {
 	}
 	return parts[1], nil
 }
+
+func HasPrefix(token, prefix string) bool {
+	return strings.HasPrefix(token, prefix)
+}
