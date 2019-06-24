@@ -18,3 +18,9 @@ func (l *Limiter) Allow(key string) bool {
 	l.hits[key]++
 	return l.hits[key] <= l.max
 }
+
+func (l *Limiter) Reset(key string) {
+	l.mu.Lock()
+	defer l.mu.Unlock()
+	delete(l.hits, key)
+}
