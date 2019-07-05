@@ -8,3 +8,9 @@ func TestNew(t *testing.T) {
 		t.Fatal(err)
 	}
 }
+
+func TestNewBadURL(t *testing.T) {
+	if _, err := New(":"); err == nil {
+		t.Fatal("expected error")
+	}
+}
