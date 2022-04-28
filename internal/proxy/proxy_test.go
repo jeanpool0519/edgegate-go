@@ -1034,3 +1034,9 @@ func TestNewBadURL(t *testing.T) {
 		t.Fatal("expected error")
 	}
 }
+
+func TestNewBadURL(t *testing.T) {
+	if _, err := New(":"); err == nil {
+		t.Fatal("expected error")
+	}
+}
