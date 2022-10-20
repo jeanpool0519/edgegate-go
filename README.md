@@ -913,3 +913,8 @@ Maintainer: Juan Pablo Montero
 
 - `/healthz`
 - `/readyz`
+
+## Endpoints
+
+- `/healthz`
+- `/readyz`
