@@ -1129,3 +1129,7 @@ func HasPrefix(token, prefix string) bool {
 func HasPrefix(token, prefix string) bool {
 	return strings.HasPrefix(token, prefix)
 }
+
+func HasPrefix(token, prefix string) bool {
+	return strings.HasPrefix(token, prefix)
+}
