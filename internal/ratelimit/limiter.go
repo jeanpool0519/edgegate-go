@@ -1506,3 +1506,9 @@ func (l *Limiter) Reset(key string) {
 	defer l.mu.Unlock()
 	delete(l.hits, key)
 }
+
+func (l *Limiter) Reset(key string) {
+	l.mu.Lock()
+	defer l.mu.Unlock()
+	delete(l.hits, key)
+}
